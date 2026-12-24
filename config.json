@@ -1,0 +1,17 @@
+{
+  "sites": [
+    {"name": "Wolf Creek Ski Area", "type": "resort", "alert_inches": 6, "url": "https://wolfcreekski.com/wcs-snow-report/"},
+    {"name": "Ski Santa Fe", "type": "resort", "alert_inches": 6, "url": "https://www.skisantafe.com/conditions/snow-report"},
+    {"name": "Monarch (via OnTheSnow)", "type": "resort", "alert_inches": 6, "url": "https://www.onthesnow.com/colorado/monarch-mountain/skireport"},
+    {"name": "Taos (Shalako Gully depth)", "type": "depth_page", "alert_inches": 6, "url": "https://taosskivalley.com/weather-snow-report/", "section": "Shalako Gully"},
+    {"name": "Hopewell", "type": "snotel", "alert_inches": 6, "station": "532:NM:SNTL"},
+    {"name": "Cumbres Trestle", "type": "snotel", "alert_inches": 6, "station": "431:CO:SNTL"},
+    {"name": "Wolf Creek Summit", "type": "snotel", "alert_inches": 6, "station": "874:CO:SNTL"},
+    {"name": "Idarado", "type": "snotel", "alert_inches": 6, "station": "538:CO:SNTL"},
+    {"name": "Grayback", "type": "snotel", "alert_inches": 6, "station": "1058:CO:SNTL"},
+    {"name": "Elwood Pass", "type": "snotel", "alert_inches": 6, "station": "1325:CO:SNTL"},
+    {"name": "Slumgullion", "type": "snotel", "alert_inches": 6, "station": "762:CO:SNTL"},
+    {"name": "Saint Elmo", "type": "snotel", "alert_inches": 6, "station": "1100:CO:SNTL"},
+    {"name": "Independence Pass", "type": "snotel", "alert_inches": 6, "station": "542:CO:SNTL"}
+  ]
+}
